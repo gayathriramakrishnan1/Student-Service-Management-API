@@ -1,0 +1,6 @@
+@AadharDetail_HostAddress = http://localhost:5069
+
+GET {{AadharDetail_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
